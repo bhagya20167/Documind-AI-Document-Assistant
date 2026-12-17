@@ -1,0 +1,136 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 650px;
+    margin: 50px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #2563eb;
+}
+
+p {
+    text-align: center;
+    color: #64748b;
+}
+
+#chat-box {
+    height: 400px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+.message {
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+.user {
+    background: #dbeafe;
+    text-align: right;
+}
+
+.bot {
+    background: #dcfce7;
+    text-align: left;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    padding: 12px 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.upload-area {
+    background: #f8fafc;
+    padding: 15px;
+    border: 1px dashed #2563eb;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.upload-area button {
+    margin-top: 10px;
+}
+.documents-section {
+    margin-top: 25px;
+}
+
+.document-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-top: 10px;
+    background: #f1f5f9;
+    border-radius: 8px;
+}
+
+.document-item button {
+    background: #dc2626;
+}
+
+.documents-section {
+    margin-top: 25px;
+    padding: 15px;
+    background: #f8fafc;
+    border-radius: 10px;
+}
+
+.documents-section h2 {
+    margin-bottom: 15px;
+}
+
+.document-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-top: 10px;
+    background: #e2e8f0;
+    border-radius: 8px;
+    gap: 10px;
+}
+
+.document-item span {
+    overflow-wrap: anywhere;
+}
+
+.document-item button {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+

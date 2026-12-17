@@ -1,0 +1,68 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DocuMind AI Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/index.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>DocuMind AI Assistant</h1>
+        <p>Ask questions about your documents</p>
+
+        <!-- PDF Upload Section -->
+        <div class="upload-area">
+            <input type="file" id="pdf-file" accept=".pdf">
+            <button onclick="uploadPDF()">Upload PDF</button>
+            <p id="upload-status"></p>
+        </div>
+
+        <!-- Uploaded Documents Section -->
+        <div class="documents-section">
+            <h2>Uploaded Documents</h2>
+
+            <button onclick="loadDocuments()">
+                Refresh Documents
+            </button>
+
+            <div id="documents-list">
+                Loading documents...
+            </div>
+        </div>
+
+        <!-- Document Selection -->
+        <div class="document-selection">
+            <label for="document-select">
+                Select a document to chat with:
+            </label>
+
+            <select id="document-select">
+                <option value="">All Documents (AI Agent)</option>
+            </select>
+        </div>
+
+        <!-- Chat Section -->
+        <div id="chat-box"></div>
+
+        <div class="input-area">
+            <input
+                type="text"
+                id="message"
+                placeholder="Ask something..."
+            >
+
+            <button onclick="sendMessage()">Send</button>
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/index.js') }}"></script>
+
+</body>
+</html>
